@@ -1,0 +1,10 @@
+{
+  "versionCode": 42,
+  "versionName": "2.6.7",
+  "date": "2026.12.19",
+  "apkUrl": "https://raw.githubusercontent.com/xiaoxiaoxin520/appai/main/Nexus-2.6.7.apk",
+  "items": [
+    "官方角色库与更新服务迁移至 GitHub，更新更稳定"
+  ],
+  "force": true
+}
